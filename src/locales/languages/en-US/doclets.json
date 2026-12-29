@@ -1,0 +1,5 @@
+{
+  "index": {
+    "binanceDatasourceConstructor": "Creates a new Binance Datasource instance."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@ares/payment-binance",
+  "version": "1.0.0",
+  "description": "ARES Binance Pay Datasource",
+  "main": "src/index.js",
+  "type": "module",
+  "dependencies": {
+    "@ares/payment-datasource": "workspace:*"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}
